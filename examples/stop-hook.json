@@ -1,0 +1,15 @@
+{
+  "_comment": "把 hooks.Stop 这一段合并到你的 ~/.claude/settings.json，记得替换 YOUR_BARK_KEY",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "curl -s -m 5 -G 'https://api.day.app/YOUR_BARK_KEY/Claude%20Code/任务完成' --data-urlencode 'sound=glass' --data-urlencode 'group=ClaudeCode' --data-urlencode 'level=timeSensitive' --data-urlencode 'icon=https://raw.githubusercontent.com/pangpangDaddy/claude-apple-watch-notify/main/icons/qiuqiu-256.png' --data-urlencode \"subtitle=$(basename \"$PWD\")\" >/dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ]
+  }
+}
